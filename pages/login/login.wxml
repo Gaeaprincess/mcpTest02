@@ -1,0 +1,19 @@
+<!--pages/login/login.wxml-->
+<view class="container">
+  <view class="login-header">
+    <image class="logo" src="/images/logo.png" mode="aspectFit" wx:if="{{hasLogo}}"></image>
+    <view class="title">Welcome to Mini Shop</view>
+    <view class="subtitle">Please login to continue</view>
+  </view>
+  
+  <view class="login-body">
+    <button 
+      class="login-btn" 
+      type="primary" 
+      bindtap="handleLogin" 
+      loading="{{isLoading}}"
+    >
+      WeChat Login
+    </button>
+  </view>
+</view>

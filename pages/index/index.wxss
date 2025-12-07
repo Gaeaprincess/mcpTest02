@@ -1,0 +1,25 @@
+/** pages/index/index.wxss */
+.container {
+  padding: 20rpx;
+  background-color: #f8f8f8;
+  min-height: 100vh;
+  display: block; /* Override default flex */
+}
+
+.product-list {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+}
+
+.product-item {
+  width: 48%; /* 2 columns */
+  margin-bottom: 20rpx;
+}
+
+.loading-state, .no-more, .empty-state {
+  text-align: center;
+  padding: 30rpx;
+  color: #999;
+  font-size: 26rpx;
+}

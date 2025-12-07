@@ -1,0 +1,20 @@
+<!--pages/index/index.wxml-->
+<view class="container">
+  <view class="product-list">
+    <block wx:for="{{products}}" wx:key="id">
+      <product-card info="{{item}}" class="product-item"></product-card>
+    </block>
+  </view>
+  
+  <view class="loading-state" wx:if="{{isLoading}}">
+    <text>Loading...</text>
+  </view>
+  
+  <view class="no-more" wx:if="{{!hasMore && products.length > 0}}">
+    <text>No more products</text>
+  </view>
+  
+  <view class="empty-state" wx:if="{{!isLoading && products.length === 0}}">
+    <text>No products found</text>
+  </view>
+</view>
